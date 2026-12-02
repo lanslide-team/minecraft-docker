@@ -280,10 +280,10 @@ lobby-scoreboard:
     - ' '
     - '&fPlayers: &a%players%&7/&a%maxplayers%'
     - ' '
-    - '&cIgnis'
+    - '&6Ignis'
     - '&bAqua'
     - '&aTerra'
-    - '&eVentus'
+    - '&5Ventus'
     - ' '
     - '&7Select team with compass'
 statistics:
