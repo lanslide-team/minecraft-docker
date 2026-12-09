@@ -26,6 +26,10 @@
   "multiverse-core": [
     "https://modrinth.com/plugin/multiverse-core"
   ],
+  "omnievents": [
+    "https://hangar.papermc.io/leonardos4enz/OmniEvents",
+    "https://github.com/leonardos4enz/fabrica-de-plugins"
+  ],
   "plotsquared": [
     "https://mvnrepository.com/artifact/com.intellectualsites.plotsquared/plotsquared-bukkit"
   ],

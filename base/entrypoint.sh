@@ -270,6 +270,10 @@ if [[ "${ENABLE_RCON,,}" == "true" ]] && [ -f /mc/settings.sh ]; then
     (
         echo "Waiting for RCON on port ${RCON_PORT}..."
 
+        export BEDWARS_AUTO_RESTART="${BEDWARS_AUTO_RESTART:-true}"
+        export BEDWARS_RESTART_DELAY="${BEDWARS_RESTART_DELAY:-15}"
+        export RCON_PASSWORD RCON_PORT
+
         if ! command -v mcrcon >/dev/null 2>&1; then
             echo "ERROR: mcrcon is not installed."
             exit 1

@@ -1,4 +1,4 @@
-ARG MC_VERSION=26.3
+ARG MC_VERSION=26.4
 FROM ghcr.io/lanslide-team/minecraft-base:v${MC_VERSION}
 #FROM minecraft-base:v${MC_VERSION}
 
