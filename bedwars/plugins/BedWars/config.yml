@@ -348,7 +348,7 @@ chat:
   death-chat: '[DEATH] '
   disable-all-chat-for-spectators: false
 rewards:
-  enabled: false
+  enabled: true
   player-win:
     - /example {player} 200
   player-win-run-immediately:
@@ -366,7 +366,7 @@ rewards:
   player-early-leave:
     - /example {player} {death} 10
   team-win:
-    - /example {team} 10
+    - /say BEDWARS_ROUND_COMPLETE
   player-team-win:
     - /example {team} {death} 10
   game-start:

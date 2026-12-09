@@ -28,14 +28,14 @@ teams:
     isNewColor: true
     color: $TEAM3_COLOR
     maxPlayers: $TEAM3_MAX_PLAYERS
-    bed: 0.0;0.0;55.0;0.0;0.0
+    bed: 55.0;0.0;0.0;0.0;0.0
     spawn: 65.0;0.0;0.0;90.0;10.0
     actualName: $TEAM3_NAME
   $TEAM4_NAME:
     isNewColor: true
     color: $TEAM4_COLOR
     maxPlayers: $TEAM4_MAX_PLAYERS
-    bed: 0.0;0.0;55.0;0.0;0.0
+    bed: 0.0;0.0;-55.0;0.0;0.0
     spawn: 0.0;0.0;-65.0;0.0;10.0
     actualName: $TEAM4_NAME
 spawners:
