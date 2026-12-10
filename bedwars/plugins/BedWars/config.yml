@@ -102,7 +102,7 @@ shop:
   citizens-enabled: false
 items:
   jointeam: COMPASS
-  leavegame: SLIME_BALL
+  leavegame: AIR
   startgame: DIAMOND
   shopback: BARRIER
   shopcosmetic: GRAY_STAINED_GLASS_PANE
@@ -394,7 +394,7 @@ hotbar:
   selector: 0
   color: 1
   start: 2
-  leave: 8
+  leave: -1
 breakable:
   enabled: false
   asblacklist: false

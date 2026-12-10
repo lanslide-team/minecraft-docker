@@ -1,6 +1,6 @@
 ARG MC_VERSION=26.4
-FROM ghcr.io/lanslide-team/minecraft-base:v${MC_VERSION}
-#FROM minecraft-base:v${MC_VERSION}
+#FROM ghcr.io/lanslide-team/minecraft-base:v${MC_VERSION}
+FROM minecraft-base:v${MC_VERSION}
 
 WORKDIR /mc
 RUN apt-get update && apt-get install -y --no-install-recommends gettext-base && rm -rf /var/lib/apt/lists/*
