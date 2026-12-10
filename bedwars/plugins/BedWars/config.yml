@@ -6,10 +6,10 @@ in-lobby-colored-leather-by-team: true
 jointeam-entity-show-name: true
 friendlyfire: false
 player-drops: true
-join-randomly-after-lobby-timeout: false
+join-randomly-after-lobby-timeout: true
 prevent-killing-villagers: true
 compass-enabled: true
-join-randomly-on-lobby-join: false
+join-randomly-on-lobby-join: true
 add-wool-to-inventory-on-join: true
 prevent-spawning-mobs: true
 spawner-holograms: true
@@ -17,7 +17,7 @@ spawner-disable-merge: true
 prevent-lobby-spawn-mobs-in-radius: 16
 spawner-holo-height: 0.25
 spawner-holograms-countdown: true
-damage-when-player-is-not-in-arena: false
+damage-when-player-is-not-in-arena: true
 remove-unused-target-blocks: true
 allow-block-falling: true
 game-start-items: false
@@ -409,7 +409,7 @@ mainlobby:
   location: ''
   world: ''
 turnOnExperimentalGroovyShop: false
-preventSpectatorFlyingAway: false
+preventSpectatorFlyingAway: true
 removePurchaseMessages: false
 removePurchaseFailedMessages: false
 removeUpgradeMessages: false
@@ -453,7 +453,7 @@ tab:
   hide-foreign-players: false
 default-permissions:
   join: true
-  leave: true
+  leave: false
   stats: true
   list: true
   rejoin: true
