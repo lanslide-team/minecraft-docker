@@ -102,7 +102,6 @@ shop:
   citizens-enabled: false
 items:
   jointeam: COMPASS
-  leavegame: AIR
   startgame: DIAMOND
   shopback: BARRIER
   shopcosmetic: GRAY_STAINED_GLASS_PANE
